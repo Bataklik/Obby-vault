@@ -1,0 +1,10 @@
+{
+  "templates": {
+    "folder": "Templates"
+  },
+  "daily-notes": {
+    "folder": "Notes/Daily",
+    "format": "YYYY-MM-DD",
+    "template": "Templates/Daily Note"
+  }
+}

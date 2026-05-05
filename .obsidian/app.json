@@ -1,0 +1,9 @@
+{
+  "useMarkdownLinks": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Notes",
+  "attachmentFolderPath": "Attachments",
+  "trashOption": "local",
+  "alwaysUpdateLinks": true,
+  "promptDelete": false
+}
